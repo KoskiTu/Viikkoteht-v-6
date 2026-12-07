@@ -20,6 +20,17 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+      "expo-camera",
+      {
+        "cameraPermission": "Allow Viikkoteht6 to access your camera",
+        "microphonePermission": "Allow Viikkoteht6 to access your microphone",
+        "recordAudioAndroid": true,
+        "barCodeScannerEnabled": true
+      }
+      ]
+    ]
   }
 }
